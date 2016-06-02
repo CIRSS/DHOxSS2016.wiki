@@ -1,5 +1,9 @@
 Welcome to the DHOxSS2016 wiki!
 
+Working to do's doc: https://docs.google.com/document/d/1rt24wN5GhSTRPwb8VuUMIQSQiIqhu8escgvtSGSYcOE/edit
+Major issues being tracked in zenhub
+
+
 Notes:
 Zenhub only works with Chrome and Firefox - and will need to be installed on the Oxford computers
 
