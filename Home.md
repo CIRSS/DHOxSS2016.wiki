@@ -2,10 +2,11 @@ Welcome to the DHOxSS2016 wiki!
 
 To Do's and major issues being tracked in Zenhub
 
-5 July 2016
-Notes on how I cleaned the files in the "Open Refine" outputs:
+## 5 July 2016
+## Notes on how I cleaned the files in the "Open Refine" outputs:
 
 **Splitting the box/folder/letter column**
+
 When I sat down to work on this tonight, I suddenly remembered the .split() recipe.  It works the same way as "split column on..." but it gives you much more control over what you can do.  You can also combine it with other "ingredients" (e.g. .replace)
 
 If you split something on itself, it splits it into an array (nb, this is v. pythonic).  So, if you just want one aspect of the list, you need to call its index. Index starts at 0 - again, v. pythonic.
