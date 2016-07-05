@@ -41,7 +41,8 @@ Clustering organization
 	
 
 
-Notes:
+
+## [old] Notes [that can probably be deleted]:
 Zenhub only works with Chrome and Firefox - and will need to be installed on the Oxford computers
 
 Use scenarios:
