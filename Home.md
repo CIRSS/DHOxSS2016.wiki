@@ -6,6 +6,7 @@ To Do's and major issues being tracked in Zenhub
 Andrea here - Bertram has tasked me with converting the dates in the "index" file to the ISO standard.  So, I'm going to follow my own advice and document things as I go along.
 
 Steps are as follows:
+
 1. I review the data to get a sense of trends and common structure. I made a text fact (click the triangle; select "Facet > text fact" -- and noticed that some of the "n.d."s (for "no date") were inconsistently punctuated.  So I normalized those
 1. I clicked through the Open Refine menus to see if there was a "convert to ISO date" function that I'd forgotten about.  There was not :(
 1. I took to google!  Google input: "convert to date open refine".  Google output: https://github.com/OpenRefine/OpenRefine/wiki/GREL-Date-Functions
