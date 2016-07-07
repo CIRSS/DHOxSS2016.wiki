@@ -3,7 +3,7 @@ Welcome to the DHOxSS2016 wiki!
 To Do's and major issues being tracked in Zenhub
 
 ## 6 July 2016 ##
-Andrea here - Bertram has tasked me with converting the dates in the "index" file to the ISO standard.  So, I'm going to follow my own advice and document things as I go along.
+Notes from Andrea - Bertram has tasked me with converting the dates in the "index" file to the ISO standard.  So, I'm going to follow my own advice and document things as I go along.
 
 Steps are as follows:
 
